@@ -1,0 +1,34 @@
+{
+  "input_text": "The day is sunny and I am very happy.",
+  "lang": "en",
+  "planner": "rules-fallback",
+  "gloss": [
+    "I",
+    "HAPPY",
+    "VERY"
+  ],
+  "emotion": "happy",
+  "intensity": "high",
+  "non_manuals": {
+    "eyebrows": "raised",
+    "mouth": "smile"
+  },
+  "timing": [
+    {
+      "token": "I",
+      "start_frame": 0,
+      "end_frame": 23
+    },
+    {
+      "token": "HAPPY",
+      "start_frame": 24,
+      "end_frame": 47
+    },
+    {
+      "token": "VERY",
+      "start_frame": 48,
+      "end_frame": 71
+    }
+  ],
+  "notes": "Rule-based prototype plan. Replace with curated ISL resources for research-grade use. Fallback used because Qwen planning failed: [Errno 11001] getaddrinfo failed"
+}

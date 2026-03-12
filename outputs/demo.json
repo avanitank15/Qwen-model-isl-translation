@@ -1,0 +1,29 @@
+{
+  "input_text": "I am very happy with the progress",
+  "lang": "en",
+  "planner": "qwen:Qwen/Qwen2.5-0.5B-Instruct",
+  "gloss": [
+    "PROGRESS",
+    "I",
+    "HAPPY"
+  ],
+  "emotion": "happy",
+  "intensity": "high",
+  "non_manuals": [
+    "brows",
+    "mouth"
+  ],
+  "timing": [
+    {
+      "object": "progress",
+      "start_frame": 0,
+      "end_frame": 1
+    },
+    {
+      "object": "happy",
+      "start_frame": 1,
+      "end_frame": 2
+    }
+  ],
+  "notes": []
+}
